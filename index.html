@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Campaña de seguridad vial inspirada en lo que la Fórmula 1 aprendió para proteger vidas.">
+<title>Seguridad vial inspirada en la F1 | Pisa el freno</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header>
+<div class="barra-nav">
+<a class="logo" href="index.html" aria-label="Pisa el freno, ir al inicio">PISA EL <span>FRENO</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Navegación principal"><ul>
+<li><a href="index.html" aria-current="page">Inicio</a></li>
+<li><a href="about.html">Sobre la causa</a></li>
+<li><a href="help.html">Cómo ayudar</a></li>
+<li><a href="resources.html">Recursos</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="contenido">
+<section class="hero">
+<svg class="pista" viewBox="0 0 400 260" aria-hidden="true" focusable="false"><path d="M40 190 C20 130 70 90 130 110 C190 130 200 60 270 50 C340 40 380 90 350 140 C320 190 260 160 230 200 C200 240 110 250 40 190 Z"/></svg>
+<h1>La F1 aprendió a salvar vidas. Tú también puedes.</h1>
+<p>Un piloto puede sobrevivir a un choque a más de 200&nbsp;km/h gracias a décadas de ingeniería en seguridad. En la calle no hay barreras especiales: hay decisiones. Tu velocidad, tu atención y tu cinturón.</p>
+<p><a class="boton" href="help.html">Quiero comprometerme</a></p>
+</section>
+
+<section class="calc" aria-labelledby="t-calc">
+<h2 id="t-calc">¿Cuánta distancia necesitas para frenar?</h2>
+<p>Mueve la velocidad y mira cuánto cambia. Prueba también con el celular en la mano.</p>
+<label for="vel">Velocidad: <output id="vel-out" for="vel">60</output> km/h</label>
+<input type="range" id="vel" min="20" max="120" step="5" value="60">
+<label class="check"><input type="checkbox" id="cel"> Estoy mirando el celular</label>
+<div class="barra" aria-hidden="true"><span id="b-react"></span><span id="b-freno"></span></div>
+<p class="leyenda" id="res" aria-live="polite"></p>
+<p class="leyenda">Amarillo: distancia mientras reaccionas. Rojo: distancia frenando. Estimado en asfalto seco, con 1.5&nbsp;s de reacción (2.5&nbsp;s con celular).</p>
+</section>
+
+<section aria-labelledby="t-hab">
+<h2 id="t-hab">Tres hábitos de piloto profesional</h2>
+<ul class="tres">
+<li><h3>Cinturón siempre</h3>Hasta el mejor piloto del mundo va bien amarrado.</li>
+<li><h3>Cero distracciones</h3>El celular se queda guardado mientras conduces.</li>
+<li><h3>Velocidad con cabeza</h3>La pista es para correr. La calle es para llegar.</li>
+</ul>
+<p><a class="boton oscuro" href="about.html">Conoce la causa</a></p>
+</section>
+</main>
+<footer>
+<p>Proyecto final de Front End &copy; 2026</p>
+<p>Sitio educativo independiente, no afiliado a la Fórmula 1 ni a la FIA.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

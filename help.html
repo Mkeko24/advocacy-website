@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Súmate al compromiso de conducir con responsabilidad.">
+<title>Cómo ayudar | Pisa el freno</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header>
+<div class="barra-nav">
+<a class="logo" href="index.html" aria-label="Pisa el freno, ir al inicio">PISA EL <span>FRENO</span></a>
+<button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
+<nav id="menu" aria-label="Navegación principal"><ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="about.html">Sobre la causa</a></li>
+<li><a href="help.html" aria-current="page">Cómo ayudar</a></li>
+<li><a href="resources.html">Recursos</a></li>
+</ul></nav>
+</div>
+</header>
+<main id="contenido">
+<h1>Cómo ayudar</h1>
+<section aria-labelledby="t-comp">
+<h2 id="t-comp">Haz tu compromiso</h2>
+<p>Cada persona que decide conducir con responsabilidad suma a una carretera más segura.</p>
+<p class="contador">Compromisos registrados en este navegador: <strong id="contador" aria-live="polite">0</strong></p>
+<form id="form-compromiso" novalidate>
+<div class="campo"><label for="nombre">Nombre</label>
+<input type="text" id="nombre" name="nombre" autocomplete="given-name" required>
+<p class="error" id="error-nombre" role="alert"></p></div>
+<div class="campo"><label for="correo">Correo electrónico</label>
+<input type="email" id="correo" name="correo" autocomplete="email" required>
+<p class="error" id="error-correo" role="alert"></p></div>
+<fieldset><legend>Mi compromiso</legend>
+<label><input type="checkbox" name="compromiso" value="cinturon"> Usar siempre el cinturón</label>
+<label><input type="checkbox" name="compromiso" value="celular"> No usar el celular al conducir</label>
+<label><input type="checkbox" name="compromiso" value="velocidad"> Respetar los límites de velocidad</label>
+<p class="error" id="error-compromiso" role="alert"></p></fieldset>
+<button type="submit" class="boton">Comprometerme</button>
+<p id="mensaje-exito" role="status"></p>
+</form>
+</section>
+
+<section aria-labelledby="t-otras">
+<h2 id="t-otras">Otras formas de ayudar</h2>
+<ul>
+<li>Comparte este sitio con tu familia y tus amistades.</li>
+<li>Habla con quien conduce distraído o a exceso de velocidad.</li>
+<li>Ofrécete como conductor designado cuando haya fiestas.</li>
+<li>Aprende más en la página de <a href="resources.html">recursos</a>.</li>
+</ul>
+</section>
+</main>
+<footer>
+<p>Proyecto final de Front End &copy; 2026</p>
+<p>Sitio educativo independiente, no afiliado a la Fórmula 1 ni a la FIA.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
